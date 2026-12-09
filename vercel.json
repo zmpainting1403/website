@@ -1,0 +1,105 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/home.php",
+      "destination": "https://zmpainting.com/",
+      "permanent": true
+    },
+    {
+      "source": "/about-us.php",
+      "destination": "https://zmpainting.com/about",
+      "permanent": true
+    },
+    {
+      "source": "/residential-painting.php",
+      "destination": "https://zmpainting.com/interior-painting",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing.php",
+      "destination": "https://zmpainting.com/exterior-painting",
+      "permanent": true
+    },
+    {
+      "source": "/commercial-painting.php",
+      "destination": "https://zmpainting.com/commercial-painting",
+      "permanent": true
+    },
+    {
+      "source": "/snow-removal.php",
+      "destination": "https://zmpainting.com/snow-removal",
+      "permanent": true
+    },
+    {
+      "source": "/insulation.php",
+      "destination": "https://zmpainting.com/",
+      "permanent": true
+    },
+    {
+      "source": "/showcase.php",
+      "destination": "https://zmpainting.com/our-work",
+      "permanent": true
+    },
+    {
+      "source": "/faq.php",
+      "destination": "https://zmpainting.com/faq",
+      "permanent": true
+    },
+    {
+      "source": "/testimonials.php",
+      "destination": "https://zmpainting.com/reviews",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us.php",
+      "destination": "https://zmpainting.com/contact",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "zmpaintingllc.com"
+        }
+      ],
+      "destination": "https://zmpainting.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.zmpaintingllc.com"
+        }
+      ],
+      "destination": "https://zmpainting.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.zmpainting.com"
+        }
+      ],
+      "destination": "https://zmpainting.com/:path*",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    }
+  ]
+}
