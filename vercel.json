@@ -3,58 +3,98 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/home",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/about-us",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/residential-painting",
+      "destination": "/interior-painting",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing",
+      "destination": "/exterior-painting",
+      "permanent": true
+    },
+    {
+      "source": "/insulation",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/showcase",
+      "destination": "/our-work",
+      "permanent": true
+    },
+    {
+      "source": "/testimonials",
+      "destination": "/reviews",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
       "source": "/home.php",
-      "destination": "https://zmpainting.com/",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/about-us.php",
-      "destination": "https://zmpainting.com/about",
+      "destination": "/about",
       "permanent": true
     },
     {
       "source": "/residential-painting.php",
-      "destination": "https://zmpainting.com/interior-painting",
+      "destination": "/interior-painting",
       "permanent": true
     },
     {
       "source": "/pressure-washing.php",
-      "destination": "https://zmpainting.com/exterior-painting",
+      "destination": "/exterior-painting",
       "permanent": true
     },
     {
       "source": "/commercial-painting.php",
-      "destination": "https://zmpainting.com/commercial-painting",
+      "destination": "/commercial-painting",
       "permanent": true
     },
     {
       "source": "/snow-removal.php",
-      "destination": "https://zmpainting.com/snow-removal",
+      "destination": "/snow-removal",
       "permanent": true
     },
     {
       "source": "/insulation.php",
-      "destination": "https://zmpainting.com/",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/showcase.php",
-      "destination": "https://zmpainting.com/our-work",
+      "destination": "/our-work",
       "permanent": true
     },
     {
       "source": "/faq.php",
-      "destination": "https://zmpainting.com/faq",
+      "destination": "/faq",
       "permanent": true
     },
     {
       "source": "/testimonials.php",
-      "destination": "https://zmpainting.com/reviews",
+      "destination": "/reviews",
       "permanent": true
     },
     {
       "source": "/contact-us.php",
-      "destination": "https://zmpainting.com/contact",
+      "destination": "/contact",
       "permanent": true
     },
     {
@@ -93,11 +133,11 @@
   ],
   "headers": [
     {
-      "source": "/(.*)",
+      "source": "/fonts/(.*)",
       "headers": [
         {
-          "key": "X-Robots-Tag",
-          "value": "noindex"
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
         }
       ]
     }
