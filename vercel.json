@@ -3,6 +3,69 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "zmpaintingllc.com"
+        }
+      ],
+      "destination": "https://zmpainting.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.zmpaintingllc.com"
+        }
+      ],
+      "destination": "https://zmpainting.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.zmpainting.com"
+        }
+      ],
+      "destination": "https://zmpainting.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/about.php",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/contact.php",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/residential.php",
+      "destination": "/interior-painting",
+      "permanent": true
+    },
+    {
+      "source": "/commercial.php",
+      "destination": "/commercial-painting",
+      "permanent": true
+    },
+    {
+      "source": "/snow.php",
+      "destination": "/snow-removal",
+      "permanent": true
+    },
+    {
       "source": "/home",
       "destination": "/",
       "permanent": true
@@ -98,40 +161,27 @@
       "permanent": true
     },
     {
-      "source": "/:path*",
-      "has": [
-        {
-          "type": "host",
-          "value": "zmpaintingllc.com"
-        }
-      ],
-      "destination": "https://zmpainting.com/:path*",
-      "permanent": true
-    },
-    {
-      "source": "/:path*",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.zmpaintingllc.com"
-        }
-      ],
-      "destination": "https://zmpainting.com/:path*",
-      "permanent": true
-    },
-    {
-      "source": "/:path*",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.zmpainting.com"
-        }
-      ],
-      "destination": "https://zmpainting.com/:path*",
+      "source": "/(.*)\\.php",
+      "destination": "/",
       "permanent": true
     }
   ],
   "headers": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "(?<sub>.*)\\.vercel\\.app"
+        }
+      ],
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
     {
       "source": "/fonts/(.*)",
       "headers": [
