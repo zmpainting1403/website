@@ -3,6 +3,8 @@ var menu=document.querySelector('.menu'),sheet=document.getElementById('sheet');
 function setMenu(o){if(!menu||!sheet)return;sheet.hidden=!o;menu.setAttribute('aria-expanded',String(o));menu.textContent=o?'Close':'Menu';document.body.classList.toggle('menuopen',o)}
 if(menu)menu.addEventListener('click',function(){setMenu(sheet.hidden)});
 if(sheet)sheet.addEventListener('click',function(e){if(e.target.closest('a'))setMenu(false)});
+document.addEventListener('click',function(e){var a=e.target.closest('a[href^="tel:"],a[href^="sms:"]');if(a)gtag('event',a.href.indexOf('tel:')===0?'click_call':'click_text',{link_url:a.href,page_path:location.pathname})});
+if(location.pathname==='/thank-you')gtag('event','generate_lead',{method:'estimate_form'});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&sheet&&!sheet.hidden){setMenu(false);menu.focus()}});
 var sc=function(){document.body.classList.toggle('scrolled',scrollY>10)};addEventListener('scroll',sc,{passive:true});sc();
 addEventListener('pageshow',function(){setMenu(false);sc()});
