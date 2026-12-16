@@ -86,11 +86,6 @@
       "permanent": true
     },
     {
-      "source": "/insulation",
-      "destination": "/",
-      "permanent": true
-    },
-    {
       "source": "/showcase",
       "destination": "/our-work",
       "permanent": true
@@ -159,11 +154,6 @@
       "source": "/contact-us.php",
       "destination": "/contact",
       "permanent": true
-    },
-    {
-      "source": "/(.*)\\.php",
-      "destination": "/",
-      "permanent": true
     }
   ],
   "headers": [
@@ -188,6 +178,28 @@
         {
           "key": "Cache-Control",
           "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(img|vid)/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
         }
       ]
     }

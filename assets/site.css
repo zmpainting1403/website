@@ -1,4 +1,4 @@
-@font-face{font-family:'Alfa Slab One';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/alfa-slab-one.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Libre Franklin';font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/libre-franklin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}:root{--blue_com_hi:url(/img/two-story-office-building-painted-blue-1600.webp);--cape_a:url(/img/after-cape-siding-and-trim-1200.webp);--com_a3:url(/img/warehouse-painted-white-western-mass-1200.webp);--drone:url(/img/palmer-office-building-from-the-air-1600.webp);--fb_island:url(/img/kitchen-cabinets-and-island-1600.webp);--int_room:url(/img/living-room-walls-and-trim-1200.webp);--kitchen:url(/img/kitchen-cabinets-1200.webp);--plow_hi:url(/img/zm-painting-plow-truck-in-snow-1600.webp);--trucks:url(/img/zm-painting-trucks-on-a-job-1200.webp);--trucks_hi:url(/img/zm-painting-trucks-at-a-house-painting-job-1600.webp);--vic_hi:url(/img/victorian-house-repainted-1600.webp);--vic_porch:url(/img/victorian-porch-and-trim-1200.webp);}@media(max-width:760px){:root{--blue_com_hi:url(/img/two-story-office-building-painted-blue-960.webp);--cape_a:url(/img/after-cape-siding-and-trim-960.webp);--com_a3:url(/img/warehouse-painted-white-western-mass-960.webp);--drone:url(/img/palmer-office-building-from-the-air-960.webp);--fb_island:url(/img/kitchen-cabinets-and-island-960.webp);--int_room:url(/img/living-room-walls-and-trim-960.webp);--kitchen:url(/img/kitchen-cabinets-960.webp);--plow_hi:url(/img/zm-painting-plow-truck-in-snow-960.webp);--trucks:url(/img/zm-painting-trucks-on-a-job-960.webp);--trucks_hi:url(/img/zm-painting-trucks-at-a-house-painting-job-960.webp);--vic_hi:url(/img/victorian-house-repainted-960.webp);--vic_porch:url(/img/victorian-porch-and-trim-960.webp);}}@media(min-width:1700px){:root{--blue_com_hi:url(/img/two-story-office-building-painted-blue-2400.webp);--cape_a:url(/img/after-cape-siding-and-trim-1200.webp);--com_a3:url(/img/warehouse-painted-white-western-mass-1200.webp);--drone:url(/img/palmer-office-building-from-the-air-1800.webp);--fb_island:url(/img/kitchen-cabinets-and-island-1600.webp);--int_room:url(/img/living-room-walls-and-trim-1200.webp);--kitchen:url(/img/kitchen-cabinets-1200.webp);--plow_hi:url(/img/zm-painting-plow-truck-in-snow-2400.webp);--trucks:url(/img/zm-painting-trucks-on-a-job-1200.webp);--trucks_hi:url(/img/zm-painting-trucks-at-a-house-painting-job-2400.webp);--vic_hi:url(/img/victorian-house-repainted-2048.webp);--vic_porch:url(/img/victorian-porch-and-trim-1200.webp);}}/* VOICE a local trade's own site, confident and plain
+@font-face{font-family:'Alfa Slab One';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/alfa-slab-one.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Libre Franklin';font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/libre-franklin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Permanent Marker';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/permanent-marker.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}:root{--blue_com_hi:url(/img/two-story-office-building-painted-blue-1600.webp);--cape_a:url(/img/after-cape-siding-and-trim-1200.webp);--com_a3:url(/img/warehouse-painted-white-western-mass-1200.webp);--drone:url(/img/palmer-office-building-from-the-air-1600.webp);--fb_island:url(/img/kitchen-cabinets-and-island-1600.webp);--int_room:url(/img/living-room-walls-and-trim-1200.webp);--kitchen:url(/img/kitchen-cabinets-1200.webp);--plow_hi:url(/img/zm-painting-plow-truck-in-snow-1600.webp);--trucks:url(/img/zm-painting-trucks-on-a-job-1200.webp);--trucks_hi:url(/img/zm-painting-trucks-at-a-house-painting-job-1600.webp);--vic_hi:url(/img/victorian-house-repainted-1600.webp);--vic_porch:url(/img/victorian-porch-and-trim-1200.webp);}@media(max-width:760px){:root{--blue_com_hi:url(/img/two-story-office-building-painted-blue-960.webp);--cape_a:url(/img/after-cape-siding-and-trim-960.webp);--com_a3:url(/img/warehouse-painted-white-western-mass-960.webp);--drone:url(/img/palmer-office-building-from-the-air-960.webp);--fb_island:url(/img/kitchen-cabinets-and-island-960.webp);--int_room:url(/img/living-room-walls-and-trim-960.webp);--kitchen:url(/img/kitchen-cabinets-960.webp);--plow_hi:url(/img/zm-painting-plow-truck-in-snow-960.webp);--trucks:url(/img/zm-painting-trucks-on-a-job-960.webp);--trucks_hi:url(/img/zm-painting-trucks-at-a-house-painting-job-960.webp);--vic_hi:url(/img/victorian-house-repainted-960.webp);--vic_porch:url(/img/victorian-porch-and-trim-960.webp);}}@media(min-width:1700px){:root{--blue_com_hi:url(/img/two-story-office-building-painted-blue-2400.webp);--cape_a:url(/img/after-cape-siding-and-trim-1200.webp);--com_a3:url(/img/warehouse-painted-white-western-mass-1200.webp);--drone:url(/img/palmer-office-building-from-the-air-1800.webp);--fb_island:url(/img/kitchen-cabinets-and-island-1600.webp);--int_room:url(/img/living-room-walls-and-trim-1200.webp);--kitchen:url(/img/kitchen-cabinets-1200.webp);--plow_hi:url(/img/zm-painting-plow-truck-in-snow-2400.webp);--trucks:url(/img/zm-painting-trucks-on-a-job-1200.webp);--trucks_hi:url(/img/zm-painting-trucks-at-a-house-painting-job-2400.webp);--vic_hi:url(/img/victorian-house-repainted-2048.webp);--vic_porch:url(/img/victorian-porch-and-trim-1200.webp);}}/* VOICE a local trade's own site, confident and plain
    IDEA Truck Day: his lettered trucks in town, the brush logo as the sign
    PICTURE his trucks and real jobs as full-width photo heroes; before and after sliders
    COLOUR navy, hi-vis yellow, warm white; yellow only for actions and the job-cards band
@@ -11,7 +11,7 @@ a{color:inherit}
 button{font:inherit;cursor:pointer}
 svg{width:20px;height:20px;flex:none}
 .wrap{max-width:1280px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-h1,h2,h4{font-family:'Alfa Slab One',Rockwell,serif;font-weight:400;line-height:1.05;letter-spacing:-.005em}
+h1,h2,h4{font-family:'Permanent Marker','Alfa Slab One',Rockwell,serif;font-weight:400;line-height:1.05;letter-spacing:-.005em}
 h2{font-size:clamp(2rem,4.2vw,3.4rem);color:var(--navy)}
 h3{font-size:1.25rem;font-weight:800;color:var(--navy);line-height:1.25}
 main>section{padding-block:clamp(56px,7vw,100px)}
@@ -45,7 +45,7 @@ header .call{background:var(--y);color:var(--navy);padding:12px 20px;border-radi
 .menu{display:none;background:none;border:2px solid #fff;color:#fff;border-radius:999px;padding:9px 16px;font-weight:700}
 .sheet{position:absolute;top:72px;left:12px;right:12px;background:var(--navy);border-radius:16px;padding:12px;display:grid;box-shadow:0 20px 40px rgba(0,0,0,.4);z-index:30}
 .sheet[hidden]{display:none}
-.sheet a{padding:14px 12px;font:400 1.35rem 'Alfa Slab One',serif;border-bottom:1px solid rgba(255,255,255,.1)}
+.sheet a{padding:14px 12px;font:400 1.35rem 'Permanent Marker','Alfa Slab One',serif;border-bottom:1px solid rgba(255,255,255,.1)}
 .sheet a:last-child{border:0;color:var(--y)}
 body.over header.top{position:absolute;left:0;right:0;background:transparent}
 
@@ -65,7 +65,7 @@ body.over main:not([hidden]) .phero .hl{visibility:visible}
 .pagehead{background:var(--navy);color:#fff}
 main>section.pagehead{padding-block:clamp(48px,6vw,80px)}
 .pagehead h1{color:#fff}.pagehead .lede{color:#D3D9EC;margin-top:12px}
-.big404{font:400 clamp(4rem,12vw,8rem)/1 'Alfa Slab One',serif;color:var(--y)}
+.big404{font:400 clamp(4rem,12vw,8rem)/1 'Permanent Marker','Alfa Slab One',serif;color:var(--y)}
 /* photos */
 .pic{background-size:cover;background-position:center;background-color:#cfd3dc;border-radius:8px;aspect-ratio:4/3;width:100%}
 /* job cards */
@@ -75,11 +75,11 @@ main>section.pagehead{padding-block:clamp(48px,6vw,80px)}
 .cards .card{background:#fff;border-radius:8px;padding:12px 12px 20px;box-shadow:0 10px 24px rgba(11,22,64,.14);text-decoration:none;transition:box-shadow .2s}
 .cards .card:hover{box-shadow:0 14px 34px rgba(11,22,64,.28)}
 .cards .card .pic{border-radius:4px}
-.cards .card b{display:block;font:400 1.5rem/1.1 'Alfa Slab One',serif;margin-top:16px;color:var(--navy)}
+.cards .card b{display:block;font:400 1.5rem/1.1 'Permanent Marker','Alfa Slab One',serif;margin-top:16px;color:var(--navy)}
 .cards .card span{font-size:15px;color:var(--muted)}
 .cardrow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
 .cardrow .card{background:#fff;border-radius:8px;padding:24px;border:1px solid var(--line);text-decoration:none}
-.cardrow .card h3{font:400 1.5rem 'Alfa Slab One',serif}
+.cardrow .card h3{font:400 1.5rem 'Permanent Marker','Alfa Slab One',serif}
 .cardrow .card p{color:var(--muted);margin-top:6px}
 /* before after */
 .baS h2{margin-bottom:30px}
@@ -145,7 +145,7 @@ form.estimate a{color:var(--navy)}
 /* blog */
 .posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
 .post{text-decoration:none;background:#fff;border-radius:8px;padding:12px 12px 20px;border:1px solid var(--line)}
-.post h3{margin-top:14px;font:400 1.3rem/1.2 'Alfa Slab One',serif}
+.post h3{margin-top:14px;font:400 1.3rem/1.2 'Permanent Marker','Alfa Slab One',serif}
 .article{max-width:760px}
 .article .answer{font-size:1.2rem;font-weight:600;background:#fff;border-left:6px solid var(--y);padding:18px 22px;border-radius:4px}
 .article h2{font-size:1.7rem;margin:36px 0 10px}
@@ -178,7 +178,7 @@ form.estimate a{color:var(--navy)}
 /* trust strip */
 .trust{background:var(--night);color:#fff;padding-block:26px!important}
 .trust .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
-.trust b{display:block;font:400 1.25rem/1.15 'Alfa Slab One',serif;color:var(--y)}
+.trust b{display:block;font:400 1.25rem/1.15 'Permanent Marker','Alfa Slab One',serif;color:var(--y)}
 .trust span{font-size:14px;color:#C9D0E6}
 /* photo pairs */
 .pairs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 24px}
@@ -189,7 +189,7 @@ form.estimate a{color:var(--navy)}
 .bawrap .bapair.wide .pic{aspect-ratio:2/1}
 /* towns */
 .tgroups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 32px;margin-top:28px}
-.tgroups h3{font:400 1.15rem/1.2 'Alfa Slab One',serif;color:var(--navy)}
+.tgroups h3{font:400 1.15rem/1.2 'Permanent Marker','Alfa Slab One',serif;color:var(--navy)}
 .tgroups p{margin-top:6px;color:var(--muted)}
 /* before/after pairs side by side */
 .pairs{grid-template-columns:1fr;max-width:1040px}
@@ -223,7 +223,7 @@ header nav.main{gap:22px}
 .incgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .inc{background:#fff;border:1px solid var(--line);border-top:5px solid var(--y);border-radius:8px;padding:22px 22px 24px;text-decoration:none;display:block}
 section.alt .inc{background:var(--paper)}
-.inc h3{font:400 1.3rem/1.15 'Alfa Slab One',serif;color:var(--navy)}
+.inc h3{font:400 1.3rem/1.15 'Permanent Marker','Alfa Slab One',serif;color:var(--navy)}
 .inc p{margin-top:8px;color:var(--muted)}
 a.inc:hover{box-shadow:0 10px 26px rgba(11,22,64,.14)}
 /* faq cards */
@@ -253,7 +253,7 @@ section.alt .faq details{background:var(--paper)}
 .townask .bigcall{font-size:clamp(1.6rem,2.6vw,2.2rem)}
 .tgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .tg{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 20px 22px}
-.tg h3{font:400 1.15rem/1.2 'Alfa Slab One',serif;margin-bottom:12px}
+.tg h3{font:400 1.15rem/1.2 'Permanent Marker','Alfa Slab One',serif;margin-bottom:12px}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chips span,.chips a{font-size:14px;font-weight:600;padding:5px 11px;border-radius:999px;background:var(--paper);border:1px solid var(--line);text-decoration:none;color:var(--ink)}
 .chips a{background:var(--y);border-color:var(--y);color:var(--navy)}
@@ -416,7 +416,7 @@ form.estimate textarea{min-height:72px}
 .xlinks a{display:inline-block;padding:10px 16px;border:1.5px solid var(--navy);border-radius:999px;font-weight:700;text-decoration:none;color:var(--navy)}
 .article .svc{margin-top:28px;padding-top:18px;border-top:1px solid rgba(0,0,0,.12)}
 .ft a.mail{display:block;margin-top:10px;color:#fff;opacity:.85}
-@media(min-width:1241px){header .hlogo{display:none}header nav.main{margin:0}header .call{margin-left:auto}}
+@media(min-width:1241px){body:has(.hhero) header .hlogo{display:none}body:has(.hhero) header nav.main{margin:0}header .call{margin-left:auto}header nav.main{margin-left:36px}}
 body:has(.hhero) header .hlogo{visibility:hidden}
 img.pic{display:block;object-fit:cover;height:auto;max-width:100%}.ba.slider img.pic{height:100%;width:100%}
 .trust .wrap{grid-template-columns:repeat(5,minmax(0,1fr))}
@@ -433,8 +433,8 @@ img.pic{display:block;object-fit:cover;height:auto;max-width:100%}.ba.slider img
 .jsteps span{color:#C9D0E6;font-size:15px;line-height:1.5}
 @media(max-width:1000px){.jsteps{grid-template-columns:1fr;gap:22px}.jsteps::before{display:none}.jsteps li:not(:last-child)::after{content:"";position:absolute;left:24px;top:50px;bottom:-22px;width:3px;background:rgba(255,255,255,.18)}.jsteps li{padding-left:70px;min-height:50px}.jsteps li::before{position:absolute;left:0;top:0;margin:0}}
 
-.post h2{margin-top:14px;font:400 1.3rem/1.2 'Alfa Slab One',serif;color:var(--navy)}
-.cardrow .card h2{font:400 1.5rem 'Alfa Slab One',serif;color:var(--navy)}
+.post h2{margin-top:14px;font:400 1.3rem/1.2 'Permanent Marker','Alfa Slab One',serif;color:var(--navy)}
+.cardrow .card h2{font:400 1.5rem 'Permanent Marker','Alfa Slab One',serif;color:var(--navy)}
 .prose h2.sm{font:800 1.25rem/1.25 'Libre Franklin',sans-serif;letter-spacing:0;margin:24px 0 8px}
 .estimate input.file{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden;clip:rect(0 0 0 0)}
 .estimate .drop{display:flex;align-items:center;gap:14px;margin-top:14px;padding:16px 18px;border:2px dashed #CFCBC1;border-radius:12px;background:#FAF8F3;color:var(--navy);cursor:pointer;transition:border-color .15s,background .15s}
@@ -469,4 +469,32 @@ img.pic{display:block;object-fit:cover;height:auto;max-width:100%}.ba.slider img
 @media(max-width:360px){.bar .btn svg{display:none}.bar .btn{padding:0 12px}}
 @media(max-width:1240px){body.scrolled:has(.hhero) header .hlogo{visibility:visible}}
 @media(max-width:600px){.bar::after{content:"";position:absolute;left:0;right:0;top:100%;height:200px;background:inherit}}
+.svclist{list-style:none;margin:0 0 30px;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.svclist li{margin:0}
+.svclist li>a,.svclist li>span{display:flex;align-items:center;gap:12px;height:100%;min-height:66px;background:#fff;border-radius:8px;padding:12px 14px;box-shadow:0 6px 16px rgba(11,22,64,.12);color:var(--navy);font-weight:700;font-size:16px;line-height:1.25;text-decoration:none;transition:box-shadow .2s,transform .2s}
+.svclist li>a:hover{box-shadow:0 10px 24px rgba(11,22,64,.24);transform:translateY(-1px)}
+.svclist li>a:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
+.svclist i{flex:none;width:30px;height:30px;border-radius:6px;background:var(--navy);display:grid;place-items:center}
+.svclist i svg{width:16px;height:16px}
+.svclist em{font-style:normal;margin-left:auto;padding-left:6px;font-size:20px;line-height:1;color:var(--navy);opacity:.55}
+@media(max-width:1000px){.svclist{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.svclist{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:26px}.svclist li>a,.svclist li>span{font-size:15px;padding:10px 12px;gap:10px;min-height:62px}.svclist i{width:26px;height:26px}.svclist i svg{width:14px;height:14px}.svclist em{display:none}.svclist li.w{grid-column:span 2}.svclist li.w>a{min-height:54px}}
+
+/* Zach's pick 2026-12-12: top headline in Permanent Marker, level, logo yellow with blue shadow */
+.hhero h1,.phero h1{font-family:'Permanent Marker','Libre Franklin',sans-serif;font-weight:400;letter-spacing:.01em;line-height:1.15;color:#F8C800;text-shadow:3px 3px 0 #0A2FD0,0 2px 14px rgba(7,12,36,.7)}
+.phero h1{font-size:clamp(1.9rem,3.4vw,3.1rem);max-width:24ch}
+main[data-page="404"] .pagehead .btn.line{border-color:#fff;color:#fff}main[data-page="404"] .pagehead .btn.line:hover{background:#fff;color:var(--navy)}
+@media(max-width:780px){.tbl{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}}
+.phero h1,.pagehead h1{overflow-wrap:break-word;hyphens:auto}
+footer .addr{margin:10px 0 0;font-size:14px;opacity:.8}
+.ft .fh{font-family:'Permanent Marker','Alfa Slab One',Rockwell,serif;color:#fff;font-size:1.1rem;margin:0 0 10px;line-height:1.05}
+@media(max-height:700px){.sheet a{padding:9px 12px;font-size:1.15rem}}
+.reads .cardrow{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:22px}.reads .cardrow .card h3{font-size:1.25rem;line-height:1.2;color:var(--navy)}.reads .cardrow .card p{color:var(--blue,#0A2FD0);font-weight:700}
+@media(max-width:800px){.reads .cardrow{grid-template-columns:1fr}}
+.where h2{font-size:clamp(1.7rem,2.8vw,2.3rem)}
+.ctaband{background:var(--navy);color:#fff;text-align:center;padding:56px 0}.ctaband h2{color:var(--y)}.ctaband p{margin:10px auto 0;max-width:46ch;opacity:.9}.ctaband .ctas{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:22px}
+.ctaband{background:var(--y);color:var(--navy)}.ctaband h2{color:var(--navy)}.ctaband .btn.y{background:var(--navy);color:#fff}.ctaband .btn.w{border:2px solid var(--navy)}
+.article h3{font:700 1.15rem/1.3 'Libre Franklin',sans-serif;margin:22px 0 0;color:var(--navy)}
+.phero h1,.pagehead h1{hyphens:manual}
+@media(max-width:360px){.pagehead h1{font-size:1.75rem!important}.phero h1{font-size:1.6rem}}
 .skip{position:absolute;left:-9999px;top:8px;z-index:100;background:#fff;color:#0B1640;padding:10px 14px;border-radius:8px;font-weight:700}.skip:focus{left:12px}
